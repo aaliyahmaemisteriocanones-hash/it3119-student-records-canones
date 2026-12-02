@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #12301f;
+  background: #d8f3dc;
+}
+main { max-width: 1100px; margin: auto; padding: 24px; }
+h1 { color: #1b4332; }
+h2 { color: #2d6a4f; }
+
+form, section {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 14px 0;
+  border: 1px solid #b7e4c7;
+  box-shadow: 0 4px 14px rgba(27, 67, 50, 0.12);
+}
+label { display: block; margin: 12px 0; }
+
+input, select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #95d5b2;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #12301f;
+}
+input:focus, select:focus { outline: 2px solid #40916c; outline-offset: 1px; }
+input[type="checkbox"] { display: inline-block; width: auto; margin: 0 8px 0 0; }
+
+button {
+  margin: 6px 8px 6px 0;
+  padding: 10px 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #2d6a4f;
+  color: #ffffff;
+  font-size: 14px;
+}
+button:hover { background: #1b4332; }
+button[type="button"] { background: #e3f4ea; color: #1b4332; border: 1px solid #95d5b2; }
+button[type="button"]:hover { background: #d0ebd9; }
+
+li { margin: 16px 0; overflow-wrap: anywhere; }
+span { display: block; }
+[role="status"] { min-height: 1.4em; font-weight: bold; color: #1b4332; }
+[hidden] { display: none !important; }
+
+.table-wrap { overflow-x: auto; margin-top: 12px; }
+table { width: 100%; border-collapse: collapse; background: #ffffff; font-size: 14px; }
+th, td { border: 1px solid #b7e4c7; padding: 8px 10px; text-align: left; white-space: nowrap; }
+th { background: #2d6a4f; color: #ffffff; position: sticky; top: 0; }
+tbody tr:nth-child(even) { background: #f1faf4; }
+tbody tr:hover { background: #d8f3dc; }
+td button { padding: 5px 10px; margin: 0 4px 0 0; }
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 14px;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #d9e3dc;
+  padding: 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.student-table th {
+  background: #dceee3;
+  color: #304b39;
+  font-weight: bold;
+}
+
+.student-table tbody tr:nth-child(even) {
+  background: #f5faf6;
+}
+
+.student-table tbody tr:hover {
+  background: #eaf4ec;
+}
+
+.student-table button {
+  margin: 3px;
+  padding: 7px 12px;
+  border: 1px solid #a8cdb5;
+  border-radius: 6px;
+  background: #e3f2e7;
+  cursor: pointer;
+}
+
+.student-table button:hover {
+  background: #cce5d3;
+}
+
